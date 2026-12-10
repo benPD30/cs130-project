@@ -9,8 +9,10 @@ Two questions for each dataset:
 
 # Astronauts
 
-What is the number of male astronauts compared to female astronauts?
+What year did the majority of missions take place?
 How long does a mission typically last?
+How does a single mission in an astronauts career compare to their lifetime mission duration?
+What is the age of the astronaut when on that specific mission?
 
 # Drugs
 
@@ -19,4 +21,4 @@ Which age group has the highest rate of tobacco cigarette use?
 
 # How would I answer my first question about astronauts.csv?
 
-I would set up a counter that will add 1 to the total depending on if they are male or female and then use the greater than opertor to compare the two values.
+I would set up a counter using a for loop and calculate which year appeared most often within that specific data set.
